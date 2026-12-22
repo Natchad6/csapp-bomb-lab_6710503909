@@ -178,7 +178,9 @@ Input ที่ใช้ : `IONEFG`
 
 ### 4. Testing Result
 
-เมื่อป้อน `IONEFG` และใช้คำสั่ง `continue` เพื่อให้โปรแกรมทำงานต่อ เจอข้อความ : `Good work! On to the next...`
+เมื่อป้อน `IONEFG` และใช้คำสั่ง `continue` เพื่อให้โปรแกรมทำงานต่อ 
+
+เจอข้อความ : `Good work! On to the next...`
 
 แสดงให้เห็นว่าเราผ่าน Phase5 ได้แล้ว
 
